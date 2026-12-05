@@ -8,6 +8,7 @@
     },
     "editor.suggestOnTriggerCharacters": true,
     "editor.parameterHints.enabled": true,
+    "editor.suggest.showWords": true,
     "editor.wordBasedSuggestions": "matchingDocuments"
   }
 }
