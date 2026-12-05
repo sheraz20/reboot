@@ -19,7 +19,7 @@ func main() {
 	// Read once; a second scan waits for another grade and may return EOF.
 	_, err := fmt.Scan(&grades)
 	if err != nil {
-		fmt.Println("Error reading input:", err)
+		fmt.Print("Error reading input:", err)
 		return
 	}
 
